@@ -1,0 +1,79 @@
+body {
+font-family: 'Quicksand', sans-serif;
+}
+
+/* OFFERS */
+#offers {
+background: url("images/offer-background.jpg") center/cover fixed;
+padding: 80px 0;
+text-align: center;
+color: white;
+}
+
+.offer-img {
+width: 200px;
+}
+
+#offers span {
+color: #e4b95b;
+}
+
+/* MENU */
+#menu {
+background: #f4f2ed;
+padding: 80px 0;
+}
+
+.menu-item {
+display: flex;
+align-items: center;
+margin-bottom: 30px;
+}
+
+.menu-item img {
+width: 80px;
+height: 80px;
+border-radius: 50%;
+margin-right: 15px;
+}
+
+.menu-item h3 {
+border-bottom: 1px dashed #ccc;
+position: relative;
+}
+
+.menu-item span {
+position: absolute;
+right: 0;
+}
+
+/* GALLERY */
+#gallery {
+background: url("images/offer-background.jpg") center/cover;
+padding: 80px 0;
+color: white;
+}
+
+.gallery-img {
+width: 100%;
+height: 250px;
+object-fit: cover;
+border-radius: 10px;
+transition: 0.3s;
+}
+
+.gallery-img:hover {
+transform: scale(1.05);
+}
+
+/* CONTACT */
+#contact {
+background: #f4f2ed;
+padding: 80px 0;
+}
+
+form input, textarea {
+width: 100%;
+margin: 10px 0;
+padding: 10px;
+}
